@@ -1,6 +1,6 @@
 {
   "name": "@igoforth/polymarket-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "MCP server exposing 47 Polymarket API tools for AI assistants",
   "type": "module",
   "license": "MIT",
@@ -45,6 +45,10 @@
     ".": {
       "types": "./dist/index.d.mts",
       "import": "./dist/index.mjs"
+    },
+    "./register": {
+      "types": "./dist/register.d.mts",
+      "import": "./dist/register.mjs"
     }
   },
   "scripts": {
