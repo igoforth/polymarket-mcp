@@ -1,0 +1,67 @@
+{
+  "name": "@igoforth/polymarket-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing 47 Polymarket API tools for AI assistants",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Ian Goforth",
+    "email": "ian.goforth@gmail.com",
+    "url": "https://ian.goforth.systems/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/igoforth/polymarket-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/igoforth/polymarket-mcp/issues"
+  },
+  "homepage": "https://github.com/igoforth/polymarket-mcp#readme",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "polymarket",
+    "prediction-market",
+    "clob",
+    "gamma",
+    "api",
+    "claude",
+    "ai-tools"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "polymarket-mcp": "./dist/index.mjs"
+  },
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "@igoforth/polymarket-api": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.24.3",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.4",
+    "tsdown": "^0.18.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
